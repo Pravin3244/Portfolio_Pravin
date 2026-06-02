@@ -1,0 +1,389 @@
+body {
+  background-color: #003049;
+  color: #f8fafc;
+  font-family: 'Nunito Sans', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #1d3557;
+   padding: 1.5rem 2rem; 
+}
+.navbar-nav .nav-link {
+  color: #fff !important;
+  font-weight: 600;
+}
+.navbar-nav .nav-link:hover {
+  color: #59B2F4 !important;
+}
+/* Change the default hamburger color */
+.navbar-toggler {
+    border: 2px solid #59B2F4; /* border color */
+    border-radius: 8px;
+    padding: 6px 10px;
+    transition: all 0.3s ease;
+}
+
+/* Hamburger icon bars */
+.navbar-toggler-icon {
+    background-image: none; /* Remove default */
+    width: 30px;
+    height: 2px;
+    background-color: #59B2F4;
+    display: block;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Add two more bars using pseudo-elements */
+.navbar-toggler-icon::before,
+.navbar-toggler-icon::after {
+    content: '';
+    width: 30px;
+    height: 2px;
+    background-color: #59B2F4;
+    display: block;
+    position: absolute;
+    left: 0;
+    transition: all 0.3s ease;
+}
+
+.navbar-toggler-icon::before {
+    top: -8px;
+}
+
+.navbar-toggler-icon::after {
+    top: 8px;
+}
+
+/* Optional: Change color on hover */
+.navbar-toggler:hover .navbar-toggler-icon,
+.navbar-toggler:hover .navbar-toggler-icon::before,
+.navbar-toggler:hover .navbar-toggler-icon::after {
+    background-color: #ff6b81;
+}
+
+/* Home Section Styling */
+.home-role span {
+  display: inline-block;
+  transition: all 0.5s ease-in-out;
+}
+
+.home-section {
+  background: linear-gradient(135deg, #191f36 0%, #262b40 100%);
+  min-height: 100vh;
+  align-items: center;
+}
+
+
+/* Floating Profile Image */
+.home-img img {
+  max-width: 280px;
+  border-radius: 50%;
+  border: 4px solid #59B2F4;
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+/* Floating Animation */
+@keyframes floatImage {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+  100% { transform: translateY(0); }
+}
+
+/* Animated Role Text */
+@keyframes textFade {
+  0% { color: #59B2F4; }
+  50% { color: #ff5e57; }
+  100% { color: #59B2F4; }
+}
+
+/* Social Icons */
+.home-icon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 45px;
+  height: 45px;
+  border: 2px solid #59B2F4;
+  border-radius: 50%;
+  color: #59B2F4;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.home-icon:hover {
+  background: #59B2F4;
+  color: #191f36;
+  transform: scale(1.2);
+  box-shadow: 0 0 10px #59B2F4;
+}
+
+/* Button */
+.btn-custom {
+  background: #59B2F4;
+  color: #191f36;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background: #468dc2;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+
+/* Buttons */
+.btn-custom {
+  background: #59B2F4;
+  color: #191f36;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-weight: 600;
+}
+.btn-custom:hover {
+  background: #468dc2;
+  color: #fff;
+}
+
+/* Home Image */
+.home-img img {
+  border-radius: 50%;
+  border: 4px solid #59B2F4;
+  max-width: 300px;
+}
+/* About Section Styling */
+.about-section {
+  background: linear-gradient(135deg, #0B1120, #1E293B); /* Premium gradient */
+  padding: 80px 20px;
+}
+
+.about-card {
+  background: #151b92;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+  max-width: 700px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.6);
+}
+
+.about-card h2 {
+  font-size: 2.3rem;
+  color: #fff;
+}
+
+.about-card h4 {
+  font-weight: 600;
+}
+
+.about-card p {
+  color: #ddd;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* Custom Button Styling */
+.btn-custom {
+  background: #59B2F4;
+  color: #fff;
+  border-radius: 30px;
+  padding: 10px 25px;
+  transition: all 0.3s ease;
+}
+
+.btn-custom:hover {
+  background: #1DA1F2;
+  box-shadow: 0 5px 20px rgba(89, 178, 244, 0.6);
+  transform: scale(1.05);
+  color: #fff;
+}
+
+.qualification-card {
+  background: #fff;
+  color: #1a1f33;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.qualification-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+  background: #59B2F4; /* Change background color on hover */
+  color: #fff; /* Change text color on hover */
+}
+
+.qualification-card:hover h4 {
+  color: #fff; /* Make title white on hover */
+}
+
+.qualification-card:hover p {
+  color: #f0f0f0; /* Make description lighter on hover */
+}
+
+/* Skills Section */
+.skills-section {
+  background: linear-gradient(135deg, #191f36, #262b40);
+  padding: 70px 0;
+  color: #fff;
+}
+
+.skills-section h2 {
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+/* Skill Card */
+.skill-card {
+  background: #ffffff;
+  color: #191f36;
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  padding: 30px;
+}
+
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+  background: #87CEEB;
+  color: #191f36;
+}
+
+/* Progress Bars */
+.skill-progress {
+  background: #e0e0e0;
+  border-radius: 25px;
+  height: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+.progress-bar {
+  height: 100%;
+  color: #fff;
+  text-align: right;
+  padding-right: 10px;
+  font-weight: 600;
+  line-height: 20px;
+  border-radius: 25px;
+  transition: width 1.5s ease-in-out;
+}
+
+.html-bar { background: linear-gradient(90deg, #ff4d4d, #ff9999); }
+.css-bar { background: linear-gradient(90deg, #1e90ff, #87cefa); }
+.js-bar { background: linear-gradient(90deg, #f0db4f, #ffd700); color:#000; }
+.python-bar { background: linear-gradient(90deg, #4B8BBE, #306998); }
+.cplusplus-bar { background: linear-gradient(90deg, #28a745, #85e085); color:#000; }
+.csharp-bar { background: linear-gradient(90deg, #ff69b4, #ffb6c1); color:#000; }
+
+/* Soft Skills */
+.soft-skill-circle {
+  width: 120px;
+  height: 120px;
+  background: #ffffff;
+  color: #191f36;
+  border-radius: 50%;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  font-size: 2rem;
+}
+.soft-skill-circle:hover {
+  transform: translateY(-10px) scale(1.1);
+  box-shadow: 0 12px 35px rgba(0,0,0,0.3);
+  background: #87CEEB;
+  color: #191f36;
+}
+
+.soft-skill-circle + h5 {
+  margin-top: 10px;
+  font-weight: 600;
+  color: #fff;
+}
+
+
+
+/* Portfolio Section */
+.portfolio-section .row {
+  gap: 30px; /* extra spacing if needed */
+}
+
+.portfolio-card img {
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.portfolio-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(70%);
+}
+
+.portfolio-section {
+  background: #0f172a;
+  padding: 80px 20px;
+}
+
+.portfolio-card {
+  border-radius: 20px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.portfolio-card img {
+  transition: transform 0.5s ease, filter 0.5s ease;
+}
+
+.portfolio-card:hover img {
+  transform: scale(1.1);
+  filter: brightness(70%);
+}
+
+.portfolio-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 20px;
+  border-radius: 20px;
+}
+
+.portfolio-card:hover .portfolio-overlay {
+  opacity: 1;
+}
+
+.portfolio-overlay h4 {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.portfolio-overlay p {
+  font-size: 1rem;
+  margin: 10px 0;
+}
+
+.portfolio-overlay .btn {
+  border-radius: 30px;
+  padding: 8px 20px;
+  font-weight: 600;
+}
+
+
+/* Footer */
+footer {
+  background: #262B40;
+  padding: 20px;
+  text-align: center;
+  border-top: 2px solid #59B2F4;
+}
